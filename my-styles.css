@@ -1,0 +1,200 @@
+/* Your Stylesheet */
+#display-01 div{
+    display: inline-block;
+    border: rgb(95, 95, 223) solid 2px;
+    margin: 20px;
+}
+#display-02 span{
+    display: block;
+    border: red solid 1.5px;
+}
+#display-03 div{
+    display: inline-block;
+    border: rgb(100, 175, 100) solid 1.5px;
+    padding:0px 45px 60px 0px;
+}
+#display-04 div:nth-child(1){
+    display: none;
+}
+
+#display-05 a{
+    display: inline-block;
+    background-color: rgb(189, 189, 189);
+    padding: 25px 510px 25px 30px ;
+}
+#display-05{
+    text-align: center;
+}
+#boxmodel-01{
+    text-align: center;
+}
+#boxmodel-01 div{
+    display: inline-block;
+    border: black solid 30px;
+    padding: 50px 330px 50px 50px;
+}   
+#boxmodel-02{
+    text-align: center;
+}
+#boxmodel-02 div{
+    display: inline-block;
+    border: black solid 30px;
+    padding: 50px 260px 50px 50px;
+}
+#float-01 img{
+    float: left;
+    padding: 30px 25px 40px 20px;
+    align-items: flex-start;
+}
+
+#float-02 img{
+    float: right;
+    margin: 30px 20px;
+
+}
+#float-02 p{
+    text-align: justify;
+}
+
+#float-03 img{
+    float: left;
+    margin: 30px 30px 20px 10px;
+
+}
+#float-03 p:last-child{
+    clear: left;
+}
+#float-04 img{
+    float: left;
+    margin: 20px 30px 20px 20px;
+}
+#float-04 div{
+    background-color: lightblue;
+    padding: 1px;
+    overflow: auto;
+}
+#float-04 p{
+    margin: 0;
+}
+#float-04>p{
+    margin: 25px 0px 0px 4px;
+}
+#float-05 p:first-child{
+    float: left;
+    width: 45%;
+    border-right: 1px solid  black;
+    padding-right: 50px;
+}
+#float-05 p:last-child{
+    float: right;
+    width: 45%;
+}
+#float-06 {
+    
+}
+
+#position-01 > div{
+    width: 5vw;
+    aspect-ratio: 1;
+    background-color: red;
+}
+#position-01 > div:nth-child(even){
+    position: relative;
+    left: 6%;
+}
+#position-02 > div {
+    border: black solid 1px;
+}
+#position-02 span{
+    position: absolute;
+}
+#position-02 span:nth-child(1){
+    top: 0;
+    left: 0;
+}
+#position-02 span:nth-child(2) {
+    top: 0;
+    right: 0;
+}
+#position-02 span:nth-child(3) {
+    bottom: 0;
+    right: 0;
+
+}
+#position-02 span:nth-child(4) {
+    bottom: 0;
+    left: 0;
+}
+
+#position-03 div{
+    height: 100px;
+    border: solid 2px black;
+    position: relative;
+}
+#position-03 span {
+    position: absolute;
+}
+#position-03 span:nth-child(1) {
+    top: 0;
+    left: 0;
+}
+
+#position-03 span:nth-child(2) {
+    top: 0;
+    right: 0;
+}
+
+#position-03 span:nth-child(3) {
+    bottom: 0;
+    right: 0;
+
+}
+
+#position-03 span:nth-child(4) {
+    bottom: 0;
+    left: 0;
+}
+
+#position-04 > div{
+    position: absolute;
+    top: 0;
+    left: 0;
+
+}
+#position-04{
+    position: static;
+}
+#position-05 .outer-box{
+    width: 4rem;
+    height: 4rem;
+    background-color: lightgray;
+    position: absolute;
+}
+#position-05 .outer-box:nth-child(1){
+    top: 0;
+    left: 0;
+}
+#position-05 .outer-box:nth-child(2) {
+    top: 0;
+    right: 0;
+}
+#position-05 .inner-box {
+    width: 1rem;
+    height: 1rem;
+    background-color: black;
+    position: absolute;
+    top: 1.5rem;
+    left: 1.5rem;
+}
+#position-07 > a{
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    padding: 10px;
+    background-color: aquamarine;
+    opacity: 0.5;
+}
+
+
+/* All your edits should go here */
+
